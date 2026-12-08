@@ -10,6 +10,8 @@ coroutines = "1.11.0"
 activity-compose = "1.13.0"
 camerax = "1.7.0"
 android-compileSdk = "37"
+# Minor API level: Compose 1.13 libraries require compiling against 37.1 or later.
+android-compileSdkMinor = "1"
 android-targetSdk = "37"
 android-minSdk = "29"
 spotless = "8.12.0"
