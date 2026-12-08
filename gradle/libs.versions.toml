@@ -1,9 +1,9 @@
 [versions]
 agp = "9.5.3"
-kotlin = "2.4.21"
-compose-multiplatform = "1.12.2"
+kotlin = "2.5.0"
+compose-multiplatform = "1.13.0"
 # Material 3 for Compose Multiplatform is versioned on its own; 1.9.0 is its latest stable release.
-compose-material3 = "1.9.0"
+compose-material3 = "1.13.0"
 # Frozen upstream at 1.7.3: the basic icon set, shown next to text labels.
 compose-material-icons = "1.7.3"
 coroutines = "1.11.0"
